@@ -3,7 +3,7 @@
 <!-- BANNER GIF: Hapus baris <img> di bawah ini, lalu drag-and-drop file GIF Marian yang udah lu download ke sini -->
 <img src="https://media1.tenor.com/m/x3K0Z5gB4a8AAAAC/marian-nikke.gif" width="100%" alt="Marian Nikke Banner" />
 
-# Halo, gua Fardiioz! 👋
+# Halo, gua Fardiioz! 
 
 **Fullstack Developer • Tech Enthusiast • Junior Game Developer • Suka Baca Komik Romance**
 
@@ -16,16 +16,16 @@
 
 ---
 
-### 🚀 Tentang Gua
+### Tentang Gua
 Halo! Gua Fardiioz, seorang developer yang lagi asik ngulik pengembangan web *fullstack* sekaligus merambah ke dunia *game development*. Di luar urusan ngoding dan *debugging*, gua paling demen baca komik romance buat *refreshing*.
 
-- 💻 Role: **Fullstack Developer & Junior Game Developer**
-- 📚 Hobi: **Baca Komik Romance & Ngulik Teknologi Baru**
-- 📫 Kontak langsung: **fardiioz2@gmail.com**
+-  Role: **Fullstack Developer & Junior Game Developer**
+-  Hobi: **Baca Komik Romance & Ngulik Teknologi Baru**
+-  Kontak langsung: **fardiioz2@gmail.com**
 
 ---
 
-### 🛠️ Tech Stack & Tools
+###  Tech Stack & Tools
 <div align="center">
   <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,html,css,git,unity,godot,vscode" />
 </div>
